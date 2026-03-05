@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan Spesial buat Kamu</title>
+    <style>
+        body {
+            background-color: #fff0f5;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            text-align: center;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 80%;
+        }
+        h1 { color: #ff4d6d; font-size: 22px; margin-bottom: 30px; }
+        .btns { margin-top: 30px; position: relative; height: 100px; }
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        #ya { background: #ff4d6d; color: white; }
+        #gak {
+            background: #ddd;
+            position: absolute;
+            left: 50%;
+            transform: translateX(10px);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="https://media.giphy.com/media/l4pTj66I4036v6f6u/giphy.gif" width="0">
+        <img src="https://ibb.co.com/WvvtqCYj"><img src="https://i.ibb.co.com/WvvtqCYj/d674348ab5a0f5e9fb44a565846e4383.gif" width="100">
+
+ <h1 style="font-size: 22px;">Kamu selalu jadi wanita paling cantik di mataku... ✨</h1>
+
+<p style="color: #ff4d6d; font-size: 16px; margin-top: 10px; padding: 0 10px;">
+   Tapi bagiku, yang paling berharga bukan cuma cantiknya kamu, tapi gimana cara kamu buat hari-hariku jadi jauh lebih berarti.Saranku play lagu meski takkan indah ya princes" ❤️
+</p>
+
+        <h1>Aku nggak bisa janjiiin hari-hari yang sempurna terus, tapi aku janji untuk nggak akan lepas tangan saat badai datang. Karena aku tahu, sesulit apa pun itu, semuanya akan terasa lebih baik kalau ada kamu. Will you be mine? </h1>
+        
+        <p>Maaf ya kalo aku belum bisa jadi cowo yg kamu mau ini aku buat sendiri makanya aku meninggalkan kamu ya karena buat ini untukmu semoga suka ya cantik </p>
+        <div class="btns">
+            <button id="ya" onclick="jawabYa()">Mau!</button>
+            <button id="gak" ontouchstart="lari(this)">Gak</button>
+        </div>
+        <img src="https://ibb.co.com/s9vCBMxY"><img src="https://i.ibb.co.com/s9vCBMxY/huggg.gif"  width="100">
+    </div>
+    <script>
+        function lari(tombol) {
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 100);
+            tombol.style.position = "fixed";
+            tombol.style.left = x + "px";
+            tombol.style.top = y + "px";
+        }
+
+        // Fungsi baru saat tombol 'Mau!' diklik
+        function jawabYa() {
+            // Ganti Giphy di dalam 'box' jadi lebih romantis
+            document.querySelector('.box img').src = 'https://media.giphy.com/media/l0HlxO3bV31H83r2/giphy.gif';
+            
+            // Pesan alert yang lucu tapi dalem
+            alert('Yeyy! Makasiii Princess ❤️\n\nPersiapkan dirimu untuk petualangan cinta yang absurd tapi asik!\n\n(p.s. Tombol \'Gak\' tadi cuma hiasan aja kok)');
+        }
+    </script>
+</body>
+</html>
